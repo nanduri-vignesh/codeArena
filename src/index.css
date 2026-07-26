@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --color-brand-cyan: #00F0FF;
+  --color-brand-cyan-dark: #00B8C4;
+  --color-brand-purple: #8B5CF6;
+  --color-brand-purple-glow: #A855F7;
+  --color-brand-pink: #FF007A;
+  --color-brand-emerald: #10B981;
+  --color-brand-amber: #F59E0B;
+}
+
+:root {
+  --bg-base: #F4F6FB;
+  --bg-surface: #FFFFFF;
+  --bg-surface-hover: #EAEFF8;
+  --bg-card: rgba(255, 255, 255, 0.85);
+  --border-glass: rgba(15, 23, 42, 0.08);
+  --border-glass-hover: rgba(0, 240, 255, 0.4);
+  
+  --txt-primary: #0F172A;
+  --txt-secondary: #475569;
+  --txt-muted: #94A3B8;
+
+  --glow-cyan: rgba(0, 240, 255, 0.25);
+  --glow-purple: rgba(139, 92, 246, 0.25);
+  --shadow-main: 0 10px 30px -10px rgba(0, 0, 0, 0.08);
+}
+
+.dark {
+  --bg-base: #07090E;
+  --bg-surface: #0E131F;
+  --bg-surface-hover: #161D2F;
+  --bg-card: rgba(14, 19, 31, 0.75);
+  --border-glass: rgba(255, 255, 255, 0.08);
+  --border-glass-hover: rgba(0, 240, 255, 0.5);
+
+  --txt-primary: #F8FAFC;
+  --txt-secondary: #94A3B8;
+  --txt-muted: #64748B;
+
+  --glow-cyan: rgba(0, 240, 255, 0.35);
+  --glow-purple: rgba(168, 85, 247, 0.35);
+  --shadow-main: 0 20px 40px -15px rgba(0, 0, 0, 0.6);
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--txt-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Background Cyber Tactical Grid */
+.cyber-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.05) 1px, transparent 0);
+  background-size: 32px 32px;
+}
+
+.light .cyber-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.04) 1px, transparent 0);
+}
+
+/* Premium Glassmorphism Cards */
+.glass-panel {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-main);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: var(--border-glass-hover);
+  box-shadow: 0 0 25px -5px var(--glow-cyan);
+}
+
+/* Radiant Gaming Gradients */
+.gradient-text-cyan {
+  background: linear-gradient(135deg, #00F0FF 0%, #7000FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-gold {
+  background: linear-gradient(135deg, #FFD700 0%, #FF8800 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-bg-cyber {
+  background: linear-gradient(135deg, rgba(0, 240, 255, 0.15) 0%, rgba(139, 92, 246, 0.15) 100%);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 240, 255, 0.5);
+}
